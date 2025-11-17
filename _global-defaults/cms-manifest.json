@@ -1,0 +1,83 @@
+{
+  "projects": [
+    {
+      "id": "sbr-queens-villa",
+      "projectName": "SBR Queens Villa",
+      "folder": "04-IV-sbr-queens-villa",
+      "projectUrl": "https://sbrglobalqueensvilla.com/",
+      "status": "live",
+      "lastUpdated": "2024-01-15",
+      "overrides": {},
+      "seo": {
+        "title": "SBR Queens Villa - Luxury Villas | Premium Living",
+        "description": "SBR Queens Villa offers premium luxury villas with world-class amenities, spacious floor plans, and exceptional living spaces designed for modern families.",
+        "canonical": "https://sbrglobalqueensvilla.com/",
+        "og_image": "./assets/logos/og-image.jpg"
+      }
+    },
+    {
+      "id": "yc-raintree",
+      "projectName": "YC Raintree",
+      "folder": "03-IV-ycraintree",
+      "projectUrl": "https://ycraintree.com/",
+      "status": "live",
+      "lastUpdated": "2024-01-10",
+      "overrides": {},
+      "seo": {
+        "title": "YC Raintree - 4 BHK Luxury Villas at Kaggalipura, Bangalore | YC Raintree",
+        "description": "YC Raintree is an exclusive villa community spread across 6.58 acres, offering spacious 4 BHK luxury villas designed for modern living amidst nature. Located in Kaggalipura, off Kanakapura Road, Bangalore.",
+        "canonical": "https://ycraintree.com/",
+        "og_image": "/assets/logo/og-image.png"
+      }
+    },
+    {
+      "id": "paradise-on-earth",
+      "projectName": "Paradise on Earth",
+      "folder": "02-IV-urbanrise",
+      "projectUrl": "https://urbanriseparadiseonearth.in/",
+      "status": "live",
+      "lastUpdated": "2024-01-08",
+      "overrides": {},
+      "seo": {
+        "title": "Paradise on Earth – Urbanrise Builders Mysuru | 3 & 4 BHK Premium Apartments",
+        "description": "Discover Paradise on Earth by Urbanrise Builders in Mysuru. Premium 3 & 4 BHK apartments with world-class amenities. Experience luxury living in the heart of Mysuru.",
+        "canonical": "https://urbanriseparadiseonearth.in/",
+        "og_image": "https://urbanriseparadiseonearth.in/images/og-image.jpg"
+      }
+    },
+    {
+      "id": "godrej-properties",
+      "projectName": "Godrej Properties",
+      "folder": "01-EB-godrej-properties",
+      "projectUrl": "",
+      "status": "in-progress",
+      "lastUpdated": "2024-01-05",
+      "overrides": {},
+      "seo": {
+        "title": "",
+        "description": "",
+        "canonical": "",
+        "og_image": ""
+      }
+    },
+    {
+      "id": "sbr-queens-villa-b",
+      "projectName": "SBR Queens Villa B",
+      "folder": "05-IV-sbr-queens-villa-b",
+      "projectUrl": "",
+      "status": "created",
+      "lastUpdated": "2024-01-01",
+      "overrides": {},
+      "seo": {
+        "title": "",
+        "description": "",
+        "canonical": "",
+        "og_image": ""
+      }
+    }
+  ],
+  "globalDefaultsRef": "/_global-defaults/default-config.json",
+  "generatedOn": "2024-01-20",
+  "version": "1.0.0"
+}
+

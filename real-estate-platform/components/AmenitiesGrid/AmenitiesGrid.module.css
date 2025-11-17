@@ -1,0 +1,132 @@
+/* AmenitiesGrid Component Styles */
+
+.grid {
+  @apply grid gap-4;
+}
+
+/* Mobile Columns */
+.grid--mobile-1 {
+  @apply grid-cols-1;
+}
+
+.grid--mobile-2 {
+  @apply grid-cols-2;
+}
+
+.grid--mobile-3 {
+  @apply grid-cols-3;
+}
+
+.grid--mobile-4 {
+  @apply grid-cols-4;
+}
+
+/* Tablet Columns */
+@media (min-width: 768px) {
+  .grid--tablet-2 {
+    @apply grid-cols-2;
+  }
+
+  .grid--tablet-3 {
+    @apply grid-cols-3;
+  }
+
+  .grid--tablet-4 {
+    @apply grid-cols-4;
+  }
+
+  .grid--tablet-5 {
+    @apply grid-cols-5;
+  }
+
+  .grid--tablet-6 {
+    @apply grid-cols-6;
+  }
+}
+
+/* Desktop Columns */
+@media (min-width: 1024px) {
+  .grid--desktop-3 {
+    @apply grid-cols-3;
+  }
+
+  .grid--desktop-4 {
+    @apply grid-cols-4;
+  }
+
+  .grid--desktop-5 {
+    @apply grid-cols-5;
+  }
+
+  .grid--desktop-6 {
+    @apply grid-cols-6;
+  }
+
+  .grid--desktop-7 {
+    @apply grid-cols-7;
+  }
+
+  .grid--desktop-8 {
+    @apply grid-cols-8;
+  }
+}
+
+.item {
+  @apply flex flex-col items-center gap-2 p-4;
+  @apply bg-gray-50 rounded-lg;
+  @apply transition-all duration-200;
+  @apply border border-gray-200;
+}
+
+.item:hover {
+  @apply bg-white shadow-md transform -translate-y-1;
+}
+
+.clickable {
+  @apply cursor-pointer;
+}
+
+.icon {
+  @apply w-12 h-12 flex items-center justify-center;
+  @apply rounded-full;
+  @apply transition-colors duration-200;
+}
+
+/* Icon Color Themes */
+.icon--blue .icon {
+  @apply bg-blue-100 text-blue-600;
+}
+
+.icon--green .icon {
+  @apply bg-green-100 text-green-600;
+}
+
+.icon--purple .icon {
+  @apply bg-purple-100 text-purple-600;
+}
+
+.icon--orange .icon {
+  @apply bg-orange-100 text-orange-600;
+}
+
+.icon--red .icon {
+  @apply bg-red-100 text-red-600;
+}
+
+.icon--gray .icon {
+  @apply bg-gray-100 text-gray-600;
+}
+
+.item:hover .icon {
+  @apply scale-110;
+}
+
+.label {
+  @apply text-sm font-medium text-gray-700 text-center;
+  @apply line-clamp-2;
+}
+
+.count {
+  @apply text-xs text-gray-500;
+}
+

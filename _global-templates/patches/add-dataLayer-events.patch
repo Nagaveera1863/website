@@ -1,0 +1,26 @@
+{
+  "id": "add-dataLayer-events",
+  "title": "Add Analytics Event Tracking",
+  "summary": "Adds dataLayer event tracking for CTA clicks and form submissions.",
+  "estimatedTimeHrs": 1,
+  "severity": "low",
+  "changes": [
+    {
+      "file": "js/main.js",
+      "action": "modify",
+      "changes": [
+        {
+          "type": "insert",
+          "after": "const $ = (selector, context = document) => context.querySelector(selector);",
+          "insert": "    // Event tracking\n    window.dataLayer = window.dataLayer || [];\n    function trackEvent(action, label) {\n      dataLayer.push({\n        event: 'interaction',\n        action: action,\n        label: label,\n        project: '{{PROJECT_NAME}}'\n      });\n    }"
+        },
+        {
+          "type": "insert",
+          "after": "if (heroCtaBtn) {",
+          "insert": "      heroCtaBtn.addEventListener('click', () => {\n        trackEvent('cta_click', 'hero_cta');\n      });"
+        }
+      ]
+    }
+  ]
+}
+

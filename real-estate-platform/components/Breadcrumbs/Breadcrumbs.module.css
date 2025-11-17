@@ -1,0 +1,53 @@
+/* Breadcrumbs Component Styles */
+
+.breadcrumbs {
+  @apply bg-white border-b border-gray-200;
+}
+
+.breadcrumbList {
+  @apply flex items-center space-x-2;
+  @apply container mx-auto px-4 py-3;
+  @apply list-none;
+  margin: 0;
+  padding: 0;
+}
+
+.breadcrumbItem {
+  @apply flex items-center;
+}
+
+.breadcrumbLink {
+  @apply text-blue-600 hover:text-blue-800 hover:underline;
+  @apply text-sm;
+  @apply transition-colors duration-200;
+}
+
+.breadcrumbCurrent {
+  @apply text-gray-900 font-medium;
+  @apply text-sm;
+}
+
+.breadcrumbSeparator {
+  @apply text-gray-400 mx-2;
+  @apply text-sm;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .breadcrumbList {
+    @apply px-2 py-2;
+    @apply overflow-x-auto;
+    @apply flex-nowrap;
+  }
+
+  .breadcrumbItem {
+    @apply flex-shrink-0;
+  }
+
+  .breadcrumbLink,
+  .breadcrumbCurrent {
+    @apply text-xs;
+    white-space: nowrap;
+  }
+}
+

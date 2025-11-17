@@ -1,0 +1,73 @@
+/* ComparisonTable Component Styles */
+
+.tableWrapper {
+  @apply w-full overflow-x-auto;
+}
+
+.table {
+  @apply min-w-full bg-white rounded-lg shadow-md border border-gray-200;
+  @apply overflow-hidden;
+}
+
+.empty {
+  @apply p-8 text-center text-gray-500 bg-gray-50 rounded-lg;
+}
+
+.header {
+  @apply grid gap-4 p-4 bg-gray-50 border-b border-gray-200;
+  grid-template-columns: 200px repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.headerCell {
+  @apply font-semibold text-gray-900;
+}
+
+.projectHeader {
+  @apply flex items-center justify-between gap-2;
+}
+
+.projectName {
+  @apply text-sm font-semibold text-gray-900 line-clamp-2;
+}
+
+.removeButton {
+  @apply w-6 h-6 flex items-center justify-center;
+  @apply text-gray-400 hover:text-red-600;
+  @apply rounded-full hover:bg-red-50;
+  @apply transition-colors duration-200;
+  @apply text-xl font-light;
+  border: none;
+  background: none;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.body {
+  @apply divide-y divide-gray-200;
+}
+
+.row {
+  @apply grid gap-4 p-4 hover:bg-gray-50 transition-colors duration-150;
+  grid-template-columns: 200px repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.labelCell {
+  @apply font-medium text-gray-700;
+}
+
+.valueCell {
+  @apply text-gray-900;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .header,
+  .row {
+    grid-template-columns: 150px repeat(auto-fit, minmax(150px, 1fr));
+  }
+
+  .projectName {
+    @apply text-xs;
+  }
+}
+

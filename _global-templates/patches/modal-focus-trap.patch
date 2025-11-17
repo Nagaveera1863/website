@@ -1,0 +1,37 @@
+{
+  "id": "modal-focus-trap",
+  "title": "Add Modal Focus Trap and ARIA Attributes",
+  "summary": "Adds proper ARIA attributes and focus trap functionality to modals for better accessibility.",
+  "estimatedTimeHrs": 1,
+  "severity": "high",
+  "changes": [
+    {
+      "file": "index.html",
+      "action": "modify",
+      "changes": [
+        {
+          "type": "replace",
+          "find": "<div class=\"modal\" id=\"contactModal\">",
+          "replace": "<div class=\"modal\" id=\"contactModal\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"contactModalTitle\">"
+        },
+        {
+          "type": "replace",
+          "find": "<h2 class=\"modal__title\">",
+          "replace": "<h2 class=\"modal__title\" id=\"contactModalTitle\">"
+        }
+      ]
+    },
+    {
+      "file": "js/main.js",
+      "action": "modify",
+      "changes": [
+        {
+          "type": "insert",
+          "after": "function openModal(modalId) {",
+          "insert": "    // Focus trap implementation\n    const focusableElements = modal.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex=\"-1\"])');\n    const firstElement = focusableElements[0];\n    const lastElement = focusableElements[focusableElements.length - 1];\n    \n    function trapFocus(e) {\n      if (e.key === 'Tab') {\n        if (e.shiftKey) {\n          if (document.activeElement === firstElement) {\n            e.preventDefault();\n            lastElement.focus();\n          }\n        } else {\n          if (document.activeElement === lastElement) {\n            e.preventDefault();\n            firstElement.focus();\n          }\n        }\n      }\n    }\n    \n    modal.addEventListener('keydown', trapFocus);"
+        }
+      ]
+    }
+  ]
+}
+

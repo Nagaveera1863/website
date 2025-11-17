@@ -1,0 +1,185 @@
+/* ImageGallery Component Styles */
+
+.gallery {
+  @apply w-full;
+}
+
+.empty {
+  @apply flex items-center justify-center h-64 bg-gray-100 rounded-lg text-gray-500;
+}
+
+.mainImageContainer {
+  @apply relative w-full mb-4;
+  @apply bg-gray-100 rounded-lg overflow-hidden;
+  aspect-ratio: 16/9;
+}
+
+.mainImage {
+  @apply relative w-full h-full;
+}
+
+.image {
+  @apply object-cover transition-transform duration-300;
+}
+
+.imagePlaceholder {
+  @apply w-full h-full flex items-center justify-center bg-gray-200 text-gray-400;
+}
+
+.navButton {
+  @apply absolute top-1/2 -translate-y-1/2 z-10;
+  @apply w-10 h-10 rounded-full bg-white/90 backdrop-blur-sm;
+  @apply flex items-center justify-center;
+  @apply shadow-lg hover:bg-white;
+  @apply transition-all duration-200;
+  @apply text-gray-700;
+  border: none;
+  cursor: pointer;
+}
+
+.navButton:hover {
+  @apply scale-110 text-blue-600;
+}
+
+.navButtonPrev {
+  @apply left-4;
+}
+
+.navButtonNext {
+  @apply right-4;
+}
+
+.counter {
+  @apply absolute bottom-4 right-4;
+  @apply px-3 py-1 bg-black/60 backdrop-blur-sm text-white rounded;
+  @apply text-sm font-medium;
+}
+
+.thumbnails {
+  @apply flex gap-2 overflow-x-auto pb-2;
+  @apply scrollbar-thin scrollbar-thumb-gray-400 scrollbar-track-gray-200;
+}
+
+.thumbnail {
+  @apply relative w-20 h-20 flex-shrink-0 rounded-lg overflow-hidden;
+  @apply border-2 border-transparent transition-all duration-200;
+  @apply cursor-pointer;
+  border: none;
+  background: none;
+}
+
+.thumbnail:hover {
+  @apply border-blue-500;
+}
+
+.thumbnailActive {
+  @apply border-blue-600;
+}
+
+.thumbnailImage {
+  @apply object-cover;
+}
+
+.thumbnailPlaceholder {
+  @apply w-full h-full flex items-center justify-center bg-gray-200 text-gray-400 text-xs;
+}
+
+/* Lightbox */
+.lightbox {
+  @apply fixed inset-0 z-50 bg-black/95;
+  @apply flex items-center justify-center;
+  @apply p-4;
+}
+
+.lightboxClose {
+  @apply absolute top-4 right-4 z-50;
+  @apply w-10 h-10 rounded-full bg-white/20 backdrop-blur-sm;
+  @apply flex items-center justify-center;
+  @apply text-white text-3xl font-light;
+  @apply hover:bg-white/30 transition-colors duration-200;
+  border: none;
+  cursor: pointer;
+}
+
+.lightboxContent {
+  @apply relative w-full h-full max-w-7xl max-h-[90vh];
+  @apply flex items-center justify-center;
+}
+
+.lightboxImage {
+  @apply object-contain transition-transform duration-300;
+  @apply max-w-full max-h-full;
+}
+
+.lightboxNav {
+  @apply absolute top-1/2 -translate-y-1/2 z-40;
+  @apply w-12 h-12 rounded-full bg-white/20 backdrop-blur-sm;
+  @apply flex items-center justify-center;
+  @apply text-white;
+  @apply hover:bg-white/30 transition-all duration-200;
+  border: none;
+  cursor: pointer;
+}
+
+.lightboxNav:hover {
+  @apply scale-110;
+}
+
+.lightboxNavPrev {
+  @apply left-4;
+}
+
+.lightboxNavNext {
+  @apply right-4;
+}
+
+.zoomControls {
+  @apply absolute bottom-4 left-1/2 -translate-x-1/2 z-40;
+  @apply flex gap-2;
+}
+
+.zoomButton {
+  @apply px-4 py-2 bg-white/20 backdrop-blur-sm text-white rounded;
+  @apply hover:bg-white/30 transition-colors duration-200;
+  @apply text-sm font-medium;
+  border: none;
+  cursor: pointer;
+}
+
+.lightboxCounter {
+  @apply absolute top-4 left-4 z-40;
+  @apply px-3 py-1 bg-white/20 backdrop-blur-sm text-white rounded;
+  @apply text-sm font-medium;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navButton {
+    @apply w-8 h-8;
+  }
+
+  .navButtonPrev {
+    @apply left-2;
+  }
+
+  .navButtonNext {
+    @apply right-2;
+  }
+
+  .thumbnail {
+    @apply w-16 h-16;
+  }
+
+  .lightboxNav {
+    @apply w-10 h-10;
+  }
+
+  .lightboxNavPrev {
+    @apply left-2;
+  }
+
+  .lightboxNavNext {
+    @apply right-2;
+  }
+}
+

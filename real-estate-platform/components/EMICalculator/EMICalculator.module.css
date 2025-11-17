@@ -1,0 +1,96 @@
+/* EMICalculator Component Styles */
+
+.calculator {
+  @apply bg-white rounded-lg shadow-md p-6;
+  @apply border border-gray-200;
+}
+
+.title {
+  @apply text-2xl font-bold text-gray-900 mb-6;
+}
+
+.form {
+  @apply space-y-6 mb-8;
+}
+
+.formGroup {
+  @apply flex flex-col gap-2;
+}
+
+.label {
+  @apply flex items-center justify-between text-sm font-medium text-gray-700;
+}
+
+.value {
+  @apply text-lg font-semibold text-blue-600;
+}
+
+.slider {
+  @apply w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer;
+  @apply accent-blue-600;
+}
+
+.slider::-webkit-slider-thumb {
+  @apply appearance-none w-5 h-5 bg-blue-600 rounded-full cursor-pointer;
+}
+
+.slider::-moz-range-thumb {
+  @apply w-5 h-5 bg-blue-600 rounded-full cursor-pointer border-0;
+}
+
+.rangeLabels {
+  @apply flex justify-between text-xs text-gray-500;
+}
+
+.results {
+  @apply grid grid-cols-2 gap-4 mb-6;
+}
+
+.resultCard {
+  @apply p-4 bg-gray-50 rounded-lg border border-gray-200;
+}
+
+.resultCardPrimary {
+  @apply bg-blue-50 border-blue-200;
+  @apply col-span-2;
+}
+
+.resultLabel {
+  @apply text-sm text-gray-600 mb-1;
+}
+
+.resultValue {
+  @apply text-xl font-bold text-gray-900;
+}
+
+.resultValuePrimary {
+  @apply text-3xl font-bold text-blue-600;
+}
+
+.breakdown {
+  @apply pt-6 border-t border-gray-200;
+}
+
+.breakdownTitle {
+  @apply text-lg font-semibold text-gray-900 mb-4;
+}
+
+.breakdownItem {
+  @apply flex justify-between py-2 text-gray-700;
+}
+
+.breakdownTotal {
+  @apply pt-2 mt-2 border-t border-gray-200 font-semibold text-gray-900;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .results {
+    @apply grid-cols-1;
+  }
+
+  .resultCardPrimary {
+    @apply col-span-1;
+  }
+}
+

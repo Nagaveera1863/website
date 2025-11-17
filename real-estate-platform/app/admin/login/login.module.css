@@ -1,0 +1,38 @@
+.loginContainer {
+  @apply min-h-screen flex items-center justify-center bg-gray-100;
+}
+
+.loginBox {
+  @apply bg-white rounded-lg shadow-md p-8 w-full max-w-md;
+}
+
+.title {
+  @apply text-2xl font-bold text-gray-900 mb-6 text-center;
+}
+
+.form {
+  @apply space-y-4;
+}
+
+.formGroup {
+  @apply space-y-2;
+}
+
+.formGroup label {
+  @apply block text-sm font-medium text-gray-700;
+}
+
+.input {
+  @apply w-full px-4 py-2 border border-gray-300 rounded-lg;
+  @apply focus:ring-2 focus:ring-blue-500 focus:border-blue-500;
+}
+
+.error {
+  @apply text-red-500 text-sm;
+}
+
+.button {
+  @apply w-full px-4 py-2 bg-blue-600 text-white rounded-lg font-semibold;
+  @apply hover:bg-blue-700 transition-colors disabled:opacity-50;
+}
+

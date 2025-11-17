@@ -1,0 +1,132 @@
+/* Lead Form Component Styles */
+
+.formContainer {
+  @apply bg-white rounded-lg shadow-md p-6;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.progressBar {
+  @apply relative w-full h-2 bg-gray-200 rounded-full mb-6;
+}
+
+.progressFill {
+  @apply absolute top-0 left-0 h-full bg-blue-600 rounded-full transition-all duration-300;
+}
+
+.progressText {
+  @apply text-sm text-gray-600 mt-2 block text-center;
+}
+
+.formGroup {
+  @apply mb-6;
+}
+
+.label {
+  @apply block text-sm font-medium text-gray-700 mb-2;
+}
+
+.required {
+  @apply text-red-500;
+}
+
+.input,
+.select,
+.textarea {
+  @apply w-full px-4 py-2 border border-gray-300 rounded-lg;
+  @apply focus:ring-2 focus:ring-blue-500 focus:border-blue-500;
+  @apply transition-colors duration-200;
+}
+
+.inputError {
+  @apply border-red-500 focus:ring-red-500 focus:border-red-500;
+}
+
+.textarea {
+  @apply resize-none;
+}
+
+.error {
+  @apply text-red-500 text-sm mt-1 block;
+}
+
+.checkboxGroup {
+  @apply space-y-2;
+}
+
+.checkboxLabel {
+  @apply flex items-center gap-2 cursor-pointer;
+}
+
+.checkboxLabel input[type="checkbox"] {
+  @apply w-4 h-4 text-blue-600 border-gray-300 rounded;
+  @apply focus:ring-blue-500;
+}
+
+.radioGroup {
+  @apply flex flex-col gap-3;
+}
+
+.radioLabel {
+  @apply flex items-center gap-2 cursor-pointer;
+}
+
+.radioLabel input[type="radio"] {
+  @apply w-4 h-4 text-blue-600 border-gray-300;
+  @apply focus:ring-blue-500;
+}
+
+.rangeGroup {
+  @apply flex items-center gap-3;
+}
+
+.rangeSeparator {
+  @apply text-gray-500;
+}
+
+.buttonGroup {
+  @apply flex gap-3 justify-end mt-6;
+}
+
+.buttonPrimary {
+  @apply px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold;
+  @apply hover:bg-blue-700 transition-colors duration-200;
+  @apply disabled:opacity-50 disabled:cursor-not-allowed;
+  @apply w-full;
+}
+
+.buttonSecondary {
+  @apply px-6 py-3 bg-gray-200 text-gray-700 rounded-lg font-semibold;
+  @apply hover:bg-gray-300 transition-colors duration-200;
+}
+
+.successMessage {
+  @apply text-center py-8;
+}
+
+.successIcon {
+  @apply w-16 h-16 text-green-500 mx-auto mb-4;
+}
+
+.successMessage h3 {
+  @apply text-2xl font-bold text-gray-900 mb-2;
+}
+
+.successMessage p {
+  @apply text-gray-600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .formContainer {
+    @apply p-4;
+  }
+
+  .rangeGroup {
+    @apply flex-col;
+  }
+
+  .rangeSeparator {
+    @apply hidden;
+  }
+}

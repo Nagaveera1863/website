@@ -1,0 +1,287 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "description": "Central data repository for all real estate projects. This file contains all project data that can be used across the platform.",
+  "version": "1.0.0",
+  "projects": [
+    {
+      "_comment": "===========================================",
+      "_comment2": "PROJECT TEMPLATE - Copy this structure",
+      "_comment3": "for each new project",
+      "_comment4": "===========================================",
+      
+      "id": "project-template",
+      "name": "Project Name",
+      "slug": "project-slug-url-friendly",
+      "tagline": "Short tagline for the project",
+      "description": "Detailed description of the project. Should be comprehensive and SEO-optimized. Include information about location, amenities, developer credibility, and unique selling points.",
+      "shortDescription": "Brief one-liner description (50-100 characters)",
+      
+      "propertyType": "villa | apartment | plot | commercial | secondary_home | gated_community | penthouse | studio | townhouse | farmhouse",
+      "propertyStatus": "under_construction | ready_to_move | pre_launch | sold_out | coming_soon",
+      
+      "configurations": [
+        {
+          "type": "1BHK | 2BHK | 3BHK | 4BHK | 5BHK | 6+BHK | studio | commercial_small | commercial_medium | commercial_large | plot_small | plot_medium | plot_large",
+          "carpetArea": 0,
+          "builtUpArea": 0,
+          "superBuiltUpArea": 0,
+          "plotArea": 0,
+          "bedrooms": 0,
+          "bathrooms": 0,
+          "balconies": 0,
+          "parking": 0,
+          "price": {
+            "type": "on_request | fixed | range | per_sqft",
+            "amount": 0,
+            "minAmount": 0,
+            "maxAmount": 0,
+            "perSqft": 0,
+            "currency": "INR",
+            "priceRange": "₹X Cr - ₹Y Cr",
+            "bookingAmount": 0,
+            "emiStartsFrom": 0,
+            "homeLoanAvailable": true,
+            "approvedBanks": ["HDFC", "SBI", "ICICI", "Axis Bank"]
+          },
+          "floorPlanImage": "/images/floorplans/plan-1.jpg",
+          "floorPlan3D": "/images/floorplans/plan-1-3d.jpg",
+          "availability": "available | sold | on_hold | reserved",
+          "totalUnits": 0,
+          "availableUnits": 0
+        }
+      ],
+      
+      "location": {
+        "id": "location-id",
+        "city": "Bangalore",
+        "state": "Karnataka",
+        "locality": "Whitefield",
+        "area": "Whitefield",
+        "pincode": "560066",
+        "address": "Complete street address",
+        "coordinates": {
+          "latitude": 12.9716,
+          "longitude": 77.5946
+        },
+        "connectivity": {
+          "distanceToMetro": 2.5,
+          "distanceToAirport": 35,
+          "distanceToRailway": 20,
+          "distanceToHighway": 5,
+          "nearbyTechParks": ["ITPL", "Manyata Tech Park"],
+          "nearbySchools": ["DPS", "International School"],
+          "nearbyHospitals": ["Apollo", "Fortis"],
+          "nearbyShoppingMalls": ["Phoenix Mall", "Forum Mall"],
+          "nearbyITCorridors": ["Whitefield", "Electronic City"]
+        },
+        "seoTitle": "SEO optimized title for location",
+        "seoDescription": "SEO description for location",
+        "localityKeywords": ["keyword1", "keyword2"]
+      },
+      
+      "developer": {
+        "id": "developer-id",
+        "name": "Developer Name",
+        "legalName": "Legal Entity Name",
+        "logo": "/images/developers/developer-logo.png",
+        "description": "Developer description and credibility",
+        "establishedYear": 2010,
+        "totalProjects": 25,
+        "totalUnitsDelivered": 5000,
+        "reraInfo": {
+          "registrationNumber": "PRM/KA/RERA/XXXX/XXX/PR/XXXXXX/XXXXXX",
+          "registrationDate": "2024-01-01",
+          "validityDate": "2026-01-01",
+          "website": "https://developer-website.com"
+        },
+        "previousProjects": [
+          {
+            "name": "Previous Project Name",
+            "location": "Location",
+            "propertyType": "apartment",
+            "yearCompleted": 2020,
+            "totalUnits": 200,
+            "status": "completed"
+          }
+        ],
+        "awards": ["Award 1", "Award 2"],
+        "certifications": ["Certification 1"],
+        "website": "https://developer-website.com",
+        "email": "info@developer.com",
+        "phone": "+91XXXXXXXXXX",
+        "address": "Developer office address",
+        "socialMedia": {
+          "facebook": "https://facebook.com/developer",
+          "instagram": "https://instagram.com/developer",
+          "linkedin": "https://linkedin.com/company/developer",
+          "twitter": "https://twitter.com/developer",
+          "youtube": "https://youtube.com/developer"
+        },
+        "rating": 4.5,
+        "reviewsCount": 150
+      },
+      
+      "price": {
+        "type": "on_request | fixed | range | per_sqft",
+        "amount": 0,
+        "minAmount": 0,
+        "maxAmount": 0,
+        "perSqft": 0,
+        "currency": "INR",
+        "priceRange": "₹X Cr - ₹Y Cr",
+        "bookingAmount": 0,
+        "emiStartsFrom": 0,
+        "homeLoanAvailable": true,
+        "approvedBanks": ["HDFC", "SBI", "ICICI"],
+        "paymentPlan": [
+          {
+            "name": "Construction Linked Plan",
+            "description": "Pay as construction progresses",
+            "stages": [
+              {
+                "name": "Booking",
+                "percentage": 10,
+                "description": "Initial booking amount"
+              },
+              {
+                "name": "Foundation",
+                "percentage": 20,
+                "description": "On foundation completion"
+              }
+            ]
+          }
+        ]
+      },
+      
+      "amenities": {
+        "swimmingPool": true,
+        "gym": true,
+        "clubhouse": true,
+        "park": true,
+        "joggingTrack": true,
+        "childrensPlayArea": true,
+        "security": true,
+        "cctv": true,
+        "powerBackup": true,
+        "waterSupply": true,
+        "parking": true,
+        "spa": false,
+        "sauna": false,
+        "tennisCourt": false,
+        "library": false,
+        "businessCenter": false,
+        "rooftopGarden": true,
+        "smartHome": false,
+        "homeAutomation": false,
+        "rainwaterHarvesting": true,
+        "solarPower": false,
+        "greenBuilding": true,
+        "lift": true,
+        "concierge": true,
+        "petFriendly": false,
+        "custom": ["Custom amenity 1", "Custom amenity 2"]
+      },
+      
+      "specifications": {
+        "totalArea": 6.58,
+        "totalUnits": 98,
+        "openSpace": 50,
+        "fsi": 1.5,
+        "buildingHeight": 45,
+        "numberOfFloors": 15,
+        "numberOfBlocks": 3,
+        "constructionStatus": "Under Construction - Phase 1",
+        "possessionDate": "2025-12-31",
+        "reraApproved": true,
+        "reraNumber": "PRM/KA/RERA/XXXX/XXX/PR/XXXXXX/XXXXXX"
+      },
+      
+      "images": {
+        "hero": ["/images/projects/project-hero-1.jpg"],
+        "gallery": ["/images/projects/project-gallery-1.jpg"],
+        "floorPlans": ["/images/projects/floorplan-1.jpg"],
+        "amenities": ["/images/projects/amenities-1.jpg"],
+        "location": ["/images/projects/location-1.jpg"],
+        "masterPlan": ["/images/projects/masterplan-1.jpg"],
+        "virtualTour": "https://virtual-tour-url.com",
+        "droneVideo": "https://drone-video-url.com",
+        "walkthroughVideo": "https://walkthrough-video-url.com"
+      },
+      
+      "seoTitle": "SEO optimized title for search engines (50-60 characters)",
+      "seoDescription": "SEO meta description (150-155 characters) with keywords and call-to-action",
+      "seoKeywords": ["keyword1", "keyword2", "keyword3"],
+      "featured": false,
+      "featuredOrder": 0,
+      
+      "highlights": [
+        "Key selling point 1",
+        "Key selling point 2",
+        "Key selling point 3"
+      ],
+      
+      "nearbyPlaces": [
+        {
+          "name": "Delhi Public School",
+          "distance": 2,
+          "category": "school"
+        },
+        {
+          "name": "Apollo Hospital",
+          "distance": 5,
+          "category": "hospital"
+        }
+      ],
+      
+      "legalStatus": "approved | pending | under_review",
+      "approvals": ["BBMP", "BDA", "RERA"],
+      
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z",
+      "publishedAt": "2024-01-01T00:00:00Z",
+      
+      "views": 0,
+      "inquiries": 0,
+      "favorites": 0
+    }
+  ],
+  
+  "_instructions": {
+    "howToAddProject": "1. Copy the project template above. 2. Fill in all required fields. 3. Ensure unique 'id' and 'slug'. 4. Add to 'projects' array. 5. Validate JSON structure.",
+    "requiredFields": [
+      "id",
+      "name",
+      "slug",
+      "description",
+      "propertyType",
+      "propertyStatus",
+      "configurations",
+      "location",
+      "developer",
+      "price",
+      "amenities",
+      "specifications",
+      "images"
+    ],
+    "optionalFields": [
+      "tagline",
+      "shortDescription",
+      "seoTitle",
+      "seoDescription",
+      "seoKeywords",
+      "featured",
+      "highlights",
+      "nearbyPlaces",
+      "legalStatus",
+      "approvals"
+    ],
+    "validationRules": {
+      "id": "Must be unique, lowercase, alphanumeric with hyphens",
+      "slug": "Must be unique, URL-friendly, lowercase, alphanumeric with hyphens",
+      "coordinates": "Must be valid latitude (-90 to 90) and longitude (-180 to 180)",
+      "price": "At least one pricing field must be provided",
+      "images": "At least hero image must be provided"
+    }
+  }
+}
+

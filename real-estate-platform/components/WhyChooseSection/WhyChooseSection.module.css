@@ -1,0 +1,103 @@
+/* WhyChooseSection Component Styles */
+
+.section {
+  @apply w-full py-12;
+}
+
+.title {
+  @apply text-3xl font-bold text-gray-900 text-center mb-8;
+}
+
+.grid {
+  @apply grid gap-6;
+}
+
+/* Mobile Columns */
+.grid--mobile-1 {
+  @apply grid-cols-1;
+}
+
+.grid--mobile-2 {
+  @apply grid-cols-2;
+}
+
+/* Tablet Columns */
+@media (min-width: 768px) {
+  .grid--tablet-2 {
+    @apply grid-cols-2;
+  }
+
+  .grid--tablet-3 {
+    @apply grid-cols-3;
+  }
+}
+
+/* Desktop Columns */
+@media (min-width: 1024px) {
+  .grid--desktop-3 {
+    @apply grid-cols-3;
+  }
+
+  .grid--desktop-4 {
+    @apply grid-cols-4;
+  }
+}
+
+.card {
+  @apply bg-white rounded-lg shadow-md p-6;
+  @apply border border-gray-200;
+  @apply text-center;
+  @apply transition-all duration-300;
+  @apply hover:shadow-xl hover:-translate-y-1;
+}
+
+.iconContainer {
+  @apply w-16 h-16 mx-auto mb-4;
+  @apply rounded-full flex items-center justify-center;
+  @apply transition-transform duration-300;
+}
+
+.card:hover .iconContainer {
+  @apply scale-110;
+}
+
+/* Icon Color Themes */
+.icon--blue .iconContainer {
+  @apply bg-blue-100 text-blue-600;
+}
+
+.icon--green .iconContainer {
+  @apply bg-green-100 text-green-600;
+}
+
+.icon--purple .iconContainer {
+  @apply bg-purple-100 text-purple-600;
+}
+
+.icon--orange .iconContainer {
+  @apply bg-orange-100 text-orange-600;
+}
+
+.icon--red .iconContainer {
+  @apply bg-red-100 text-red-600;
+}
+
+.cardTitle {
+  @apply text-xl font-semibold text-gray-900 mb-2;
+}
+
+.cardDescription {
+  @apply text-gray-600 leading-relaxed;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .title {
+    @apply text-2xl;
+  }
+
+  .card {
+    @apply p-4;
+  }
+}
+

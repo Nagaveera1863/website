@@ -1,0 +1,26 @@
+{
+  "id": "add-lazy-loading",
+  "title": "Add Lazy Loading to Below-Fold Images",
+  "summary": "Adds loading='lazy' attribute to images below the fold for better performance.",
+  "estimatedTimeHrs": 0.5,
+  "severity": "medium",
+  "changes": [
+    {
+      "file": "index.html",
+      "action": "modify",
+      "changes": [
+        {
+          "type": "replace",
+          "find": "<img src=\"./assets/gallery/",
+          "replace": "<img src=\"./assets/gallery/\" loading=\"lazy\""
+        },
+        {
+          "type": "replace",
+          "find": "<img src=\"./assets/amenities/",
+          "replace": "<img src=\"./assets/amenities/\" loading=\"lazy\""
+        }
+      ]
+    }
+  ]
+}
+

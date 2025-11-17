@@ -1,0 +1,21 @@
+{
+  "id": "hero-optimizations",
+  "title": "Optimize Hero Section",
+  "summary": "Adds srcset attributes, WebP fallbacks, and ensures CTA is above the fold.",
+  "estimatedTimeHrs": 2,
+  "severity": "high",
+  "changes": [
+    {
+      "file": "index.html",
+      "action": "modify",
+      "changes": [
+        {
+          "type": "replace",
+          "find": "<img src=\"./assets/hero/hero-1.jpg\"",
+          "replace": "<img src=\"./assets/hero/hero-1.jpg\" srcset=\"./assets/hero/hero-1.webp 1920w, ./assets/hero/hero-1.jpg 1920w\" loading=\"eager\""
+        }
+      ]
+    }
+  ]
+}
+

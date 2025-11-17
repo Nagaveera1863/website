@@ -1,0 +1,224 @@
+/* PropertyCard Component Styles */
+
+.card {
+  @apply bg-white rounded-lg shadow-md overflow-hidden transition-all duration-300;
+  @apply hover:shadow-xl hover:-translate-y-1;
+  @apply border border-gray-200;
+}
+
+.cardLink {
+  @apply block h-full;
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Size Variants */
+.card--small {
+  @apply max-w-sm;
+}
+
+.card--medium {
+  @apply max-w-md;
+}
+
+.card--large {
+  @apply max-w-lg;
+}
+
+/* Layout Variants */
+.card--grid {
+  @apply flex flex-col;
+}
+
+.card--list {
+  @apply flex flex-row;
+}
+
+.card--list .imageContainer {
+  @apply w-1/3 flex-shrink-0;
+}
+
+.card--list .content {
+  @apply flex-1;
+}
+
+/* Image Container */
+.imageContainer {
+  @apply relative w-full h-48 overflow-hidden bg-gray-100;
+  position: relative;
+}
+
+.card--small .imageContainer {
+  @apply h-40;
+}
+
+.card--large .imageContainer {
+  @apply h-64;
+}
+
+.image {
+  @apply object-cover transition-transform duration-300;
+}
+
+.card:hover .image {
+  @apply scale-110;
+}
+
+.imagePlaceholder {
+  @apply w-full h-full flex items-center justify-center bg-gray-200 text-gray-400;
+}
+
+/* Badges */
+.badges {
+  @apply absolute top-2 left-2 flex flex-wrap gap-2 z-10;
+}
+
+.badge {
+  @apply px-2 py-1 text-xs font-semibold rounded-md backdrop-blur-sm;
+  @apply text-white;
+}
+
+.badgeStatus {
+  @apply bg-blue-600/80;
+}
+
+.badgeRERA {
+  @apply bg-green-600/80;
+}
+
+.badgePrice {
+  @apply bg-purple-600/80;
+}
+
+/* Action Buttons */
+.actions {
+  @apply absolute top-2 right-2 flex flex-col gap-2 z-10;
+  @apply opacity-0 transition-opacity duration-300;
+}
+
+.card:hover .actions {
+  @apply opacity-100;
+}
+
+.actionButton {
+  @apply w-10 h-10 rounded-full bg-white/90 backdrop-blur-sm;
+  @apply flex items-center justify-center;
+  @apply shadow-md hover:shadow-lg;
+  @apply transition-all duration-200;
+  @apply hover:bg-white hover:scale-110;
+  @apply text-gray-700;
+  border: none;
+  cursor: pointer;
+}
+
+.actionButton:hover {
+  @apply text-blue-600;
+}
+
+.favoriteActive {
+  @apply text-red-500 bg-red-50;
+}
+
+/* Hover Overlay */
+.hoverOverlay {
+  @apply absolute inset-0 bg-black/40 opacity-0 transition-opacity duration-300;
+  @apply flex items-center justify-center z-20;
+}
+
+.card:hover .hoverOverlay {
+  @apply opacity-100;
+}
+
+.hoverText {
+  @apply text-white font-semibold text-lg;
+}
+
+/* Content */
+.content {
+  @apply p-4 flex flex-col gap-3;
+}
+
+.header {
+  @apply flex flex-col gap-1;
+}
+
+.title {
+  @apply text-xl font-bold text-gray-900 line-clamp-2;
+}
+
+.tagline {
+  @apply text-sm text-gray-600 line-clamp-1;
+}
+
+.location {
+  @apply flex items-center gap-2 text-sm text-gray-600;
+}
+
+.location svg {
+  @apply text-gray-400;
+}
+
+.details {
+  @apply flex flex-wrap gap-4 text-sm;
+}
+
+.detailItem {
+  @apply flex flex-col gap-1;
+}
+
+.detailLabel {
+  @apply text-gray-500 text-xs uppercase tracking-wide;
+}
+
+.detailValue {
+  @apply text-gray-900 font-medium;
+}
+
+.price {
+  @apply flex flex-col gap-1 pt-2 border-t border-gray-200;
+}
+
+.priceLabel {
+  @apply text-xs text-gray-500 uppercase tracking-wide;
+}
+
+.priceValue {
+  @apply text-xl font-bold text-blue-600;
+}
+
+.highlights {
+  @apply flex flex-wrap gap-2;
+}
+
+.highlight {
+  @apply px-2 py-1 text-xs bg-blue-50 text-blue-700 rounded;
+  @apply font-medium;
+}
+
+.footer {
+  @apply flex items-center justify-between pt-2 border-t border-gray-200;
+}
+
+.developer {
+  @apply text-sm text-gray-600;
+}
+
+.rating {
+  @apply text-sm text-yellow-600 font-medium;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .card--list {
+    @apply flex-col;
+  }
+
+  .card--list .imageContainer {
+    @apply w-full h-48;
+  }
+
+  .actions {
+    @apply opacity-100;
+  }
+}
+

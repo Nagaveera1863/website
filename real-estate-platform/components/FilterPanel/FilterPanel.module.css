@@ -1,0 +1,90 @@
+/* FilterPanel Component Styles */
+
+.panel {
+  @apply bg-white rounded-lg shadow-md border border-gray-200;
+}
+
+.header {
+  @apply flex items-center justify-between p-4 border-b border-gray-200;
+}
+
+.title {
+  @apply text-xl font-bold text-gray-900;
+}
+
+.toggleButton {
+  @apply p-2 hover:bg-gray-100 rounded transition-colors duration-200;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.rotated {
+  @apply transform rotate-180;
+  transition: transform 0.3s;
+}
+
+.content {
+  @apply p-4 space-y-6;
+}
+
+.filterSection {
+  @apply space-y-3;
+}
+
+.sectionTitle {
+  @apply text-sm font-semibold text-gray-900 uppercase tracking-wide;
+}
+
+.checkboxGroup {
+  @apply space-y-2;
+}
+
+.checkboxLabel {
+  @apply flex items-center gap-2 cursor-pointer;
+  @apply text-sm text-gray-700;
+}
+
+.checkbox {
+  @apply w-4 h-4 text-blue-600;
+  @apply focus:ring-2 focus:ring-blue-500;
+  @apply rounded border-gray-300;
+}
+
+.rangeInputs {
+  @apply grid grid-cols-2 gap-3;
+}
+
+.rangeInput {
+  @apply flex flex-col gap-1;
+}
+
+.rangeInput label {
+  @apply text-xs text-gray-600;
+}
+
+.input {
+  @apply w-full px-3 py-2 border border-gray-300 rounded;
+  @apply focus:outline-none focus:ring-2 focus:ring-blue-500;
+  @apply text-sm;
+}
+
+.rangeDisplay {
+  @apply text-sm font-medium text-blue-600 mt-2;
+}
+
+.resetButton {
+  @apply w-full px-4 py-2 bg-gray-100 text-gray-700 rounded;
+  @apply hover:bg-gray-200 transition-colors duration-200;
+  @apply font-medium;
+  border: none;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .rangeInputs {
+    @apply grid-cols-1;
+  }
+}
+

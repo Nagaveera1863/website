@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{PROJECT_NAME}} - Luxury Real Estate | {{COMPANY_NAME}}</title>
+    <meta name="description" content="{{PROJECT_NAME}} offers premium luxury properties with world-class amenities, spacious floor plans, and exceptional living spaces designed for modern families.">
+    <meta name="keywords" content="luxury properties, premium homes, real estate, {{PROJECT_NAME}}">
+    <meta name="author" content="{{COMPANY_NAME}}">
+    <link rel="canonical" href="{{PROJECT_URL}}">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{PROJECT_URL}}">
+    <meta property="og:title" content="{{PROJECT_NAME}} - Luxury Real Estate | {{COMPANY_NAME}}">
+    <meta property="og:description" content="{{PROJECT_NAME}} offers premium luxury properties with world-class amenities, spacious floor plans, and exceptional living spaces designed for modern families.">
+    <meta property="og:image" content="./assets/logos/og-image.jpg">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{PROJECT_NAME}} - Luxury Real Estate | {{COMPANY_NAME}}">
+    <meta name="twitter:description" content="{{PROJECT_NAME}} offers premium luxury properties with world-class amenities, spacious floor plans, and exceptional living spaces designed for modern families.">
+    <meta name="twitter:image" content="./assets/logos/og-image.jpg">
+    
+    <!-- Preconnect for Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700&display=swap">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./assets/logos/favicon.png">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="./css/style.css">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ResidentialComplex",
+      "name": "{{PROJECT_NAME}}",
+      "description": "{{PROJECT_NAME}} offers premium luxury properties with world-class amenities, spacious floor plans, and exceptional living spaces designed for modern families.",
+      "developer": {
+        "@type": "Organization",
+        "name": "{{COMPANY_NAME}}"
+      },
+      "url": "{{PROJECT_URL}}",
+      "telephone": "{{MOBILE_NUMBER_1}}"
+    }
+    </script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header__content">
+                <div class="header__logo">
+                    <img src="./assets/logos/logo.png" alt="{{PROJECT_NAME}} Logo" class="header__logo-img" loading="eager">
+                </div>
+                <nav class="header__nav" id="headerNav">
+                    <ul class="header__nav-list">
+                        <li><a href="#home" class="header__nav-link">HOME</a></li>
+                        <li><a href="#amenities" class="header__nav-link">AMENITIES</a></li>
+                        <li><a href="#gallery" class="header__nav-link">GALLERY</a></li>
+                        <li><a href="#floor-plans" class="header__nav-link">FLOOR PLAN</a></li>
+                        <li><a href="#location" class="header__nav-link">LOCATION</a></li>
+                    </ul>
+                </nav>
+                <button class="header__cta-btn btn btn--primary" id="headerCtaBtn">ENQUIRE NOW</button>
+                <button class="header__mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Key Information Cards Section -->
+    <section class="key-info" id="key-info">
+        <div class="container">
+            <div class="key-info__grid">
+                <div class="key-info__card">
+                    <div class="key-info__label">LOCATION</div>
+                    <div class="key-info__value">{{PROJECT_LOCATION}}</div>
+                </div>
+                <div class="key-info__card">
+                    <div class="key-info__label">TYPOLOGY</div>
+                    <div class="key-info__value">{{PROJECT_TYPOLOGY}}</div>
+                </div>
+                <div class="key-info__card">
+                    <div class="key-info__label">PROJECT STATUS</div>
+                    <div class="key-info__value">{{PROJECT_STATUS}}</div>
+                </div>
+                <div class="key-info__card">
+                    <div class="key-info__label">PRICE</div>
+                    <div class="key-info__value">{{PROJECT_PRICE}}</div>
+                </div>
+                <div class="key-info__card">
+                    <div class="key-info__label">DEVELOPMENT AREA</div>
+                    <div class="key-info__value">{{PROJECT_AREA}}</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero__slider" id="heroSlider">
+            <div class="hero__slide hero__slide--active">
+                <div class="hero__image-wrapper">
+                    <img src="./assets/hero/hero-1.jpg" alt="{{PROJECT_NAME}} Hero Image" class="hero__image" loading="eager">
+                </div>
+                <div class="hero__overlay"></div>
+                <div class="hero__content">
+                    <div class="container">
+                        <h1 class="hero__title">The ultimate living - {{PROJECT_NAME}}</h1>
+                        <p class="hero__description">{{PROJECT_DESCRIPTION}}</p>
+                        <div class="hero__cta-group">
+                            <button class="btn btn--primary btn--large" id="heroCtaBtn">Enquire now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Highlights Section -->
+    <section class="highlights" id="highlights">
+        <div class="container">
+            <h2 class="section__title">Project highlights</h2>
+            <ul class="highlights__list">
+                <li class="highlights__item">{{HIGHLIGHT_1}}</li>
+                <li class="highlights__item">{{HIGHLIGHT_2}}</li>
+                <li class="highlights__item">{{HIGHLIGHT_3}}</li>
+                <li class="highlights__item">{{HIGHLIGHT_4}}</li>
+                <li class="highlights__item">{{HIGHLIGHT_5}}</li>
+                <li class="highlights__item">{{HIGHLIGHT_6}}</li>
+                <li class="highlights__item">{{HIGHLIGHT_7}}</li>
+            </ul>
+            <div class="highlights__cta">
+                <button class="btn btn--primary" id="highlightsCtaBtn">Enquire now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Section -->
+    <section class="why-choose" id="why-choose">
+        <div class="container">
+            <h2 class="section__title">Why choose {{PROJECT_NAME}}?</h2>
+            <div class="why-choose__content">
+                <p class="why-choose__description">{{WHY_CHOOSE_DESCRIPTION}}</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section class="amenities" id="amenities">
+        <div class="container">
+            <h2 class="section__title">Amenities</h2>
+            <p class="section__subtitle">*Images used for representation purpose only</p>
+            <div class="amenities__grid" id="amenitiesGrid">
+                <!-- Amenities will be auto-populated from assets/amenities -->
+                <div class="amenity-card">
+                    <div class="amenity-card__image">
+                        <img src="./assets/amenities/amenity-1.jpg" alt="Amenity" loading="lazy">
+                    </div>
+                    <h3 class="amenity-card__title">Swimming Pool</h3>
+                </div>
+                <!-- More amenities will be added dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2 class="section__title">Gallery</h2>
+            <div class="gallery__grid" id="galleryGrid">
+                <!-- Gallery images will be auto-populated from assets/gallery -->
+                <div class="gallery__item">
+                    <img src="./assets/gallery/gallery-01.jpg" alt="{{PROJECT_NAME}} Gallery" class="gallery__image" loading="lazy" data-lightbox="gallery">
+                </div>
+                <!-- More gallery items will be added dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Floor Plans Section -->
+    <section class="floor-plans" id="floor-plans">
+        <div class="container">
+            <h2 class="section__title">Floor Plan</h2>
+            <div class="floor-plans__content">
+                <div class="floor-plans__preview" id="floorPlanPreview">
+                    <div class="floor-plans__images">
+                        <img src="./assets/floor-plans/fp-type1.png" alt="Floor Plan" class="floor-plans__image floor-plans__image--active" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Price and Row House Type Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <h2 class="section__title">Price and row house type</h2>
+            <div class="pricing__header">
+                <h3 class="pricing__subtitle">{{PROJECT_NAME}} - {{PROJECT_LOCATION_SHORT}}</h3>
+                <p class="pricing__rera">RERA registered {{PROJECT_AREA}} township</p>
+                <p class="pricing__amenities">{{AMENITIES_COUNT}}+ amenities with green open spaces</p>
+                <p class="pricing__offer">Register to unlock pre-launch offer price now</p>
+            </div>
+            <div class="pricing__table-wrapper">
+                <table class="pricing__table">
+                    <thead>
+                        <tr>
+                            <th>Type</th>
+                            <th>Area</th>
+                            <th>Offer price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>{{VILLA_TYPE_1}}</td>
+                            <td>{{VILLA_AREA_1}}</td>
+                            <td><button class="btn btn--link" data-unlock="type1">Unlock price now</button></td>
+                        </tr>
+                        <tr>
+                            <td>{{VILLA_TYPE_2}}</td>
+                            <td>{{VILLA_AREA_2}}</td>
+                            <td><button class="btn btn--link" data-unlock="type2">Unlock price now</button></td>
+                        </tr>
+                        <tr>
+                            <td>{{VILLA_TYPE_3}}</td>
+                            <td>{{VILLA_AREA_3}}</td>
+                            <td><button class="btn btn--link" data-unlock="type3">Unlock price now</button></td>
+                        </tr>
+                        <tr>
+                            <td>{{VILLA_TYPE_4}}</td>
+                            <td>{{VILLA_AREA_4}}</td>
+                            <td><button class="btn btn--link" data-unlock="type4">Unlock price now</button></td>
+                        </tr>
+                        <tr>
+                            <td>{{VILLA_TYPE_5}}</td>
+                            <td>{{VILLA_AREA_5}}</td>
+                            <td><button class="btn btn--link" data-unlock="type5">Unlock price now</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location" id="location">
+        <div class="container">
+            <h2 class="section__title">Location</h2>
+            <div class="location__content">
+                <ul class="location__list">
+                    <li class="location__item">{{LOCATION_POINT_1}}</li>
+                    <li class="location__item">{{LOCATION_POINT_2}}</li>
+                    <li class="location__item">{{LOCATION_POINT_3}}</li>
+                    <li class="location__item">{{LOCATION_POINT_4}}</li>
+                </ul>
+            </div>
+            <div class="location__address">
+                <h3 class="location__address-title">SITE ADDRESS</h3>
+                <p class="location__address-text">{{PROJECT_NAME}} - {{PROJECT_LOCATION_SHORT}} - {{PROJECT_PINCODE}}</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQs Section -->
+    <section class="faqs" id="faqs">
+        <div class="container">
+            <h2 class="section__title">FAQs</h2>
+            <div class="faqs__list">
+                <div class="faq__item">
+                    <button class="faq__question" aria-expanded="false">
+                        <span>{{FAQ_QUESTION_1}}</span>
+                        <span class="faq__icon">+</span>
+                    </button>
+                    <div class="faq__answer">
+                        <p>{{FAQ_ANSWER_1}}</p>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <button class="faq__question" aria-expanded="false">
+                        <span>{{FAQ_QUESTION_2}}</span>
+                        <span class="faq__icon">+</span>
+                    </button>
+                    <div class="faq__answer">
+                        <p>{{FAQ_ANSWER_2}}</p>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <button class="faq__question" aria-expanded="false">
+                        <span>{{FAQ_QUESTION_3}}</span>
+                        <span class="faq__icon">+</span>
+                    </button>
+                    <div class="faq__answer">
+                        <p>{{FAQ_ANSWER_3}}</p>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <button class="faq__question" aria-expanded="false">
+                        <span>{{FAQ_QUESTION_4}}</span>
+                        <span class="faq__icon">+</span>
+                    </button>
+                    <div class="faq__answer">
+                        <p>{{FAQ_ANSWER_4}}</p>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <button class="faq__question" aria-expanded="false">
+                        <span>{{FAQ_QUESTION_5}}</span>
+                        <span class="faq__icon">+</span>
+                    </button>
+                    <div class="faq__answer">
+                        <p>{{FAQ_ANSWER_5}}</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__disclaimer">
+                <p class="footer__disclaimer-text">Disclaimer: By submitting your contact details through any form on this website, you agree to be contacted by {{COMPANY_NAME}} via phone, email, Whatsapp or SMS. This consent includes communications related to project updates, promotional offers, and other relevant information. Your contact information will be kept confidential.</p>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2025. All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <!-- Enquire Now Modal -->
+    <div class="modal" id="enquireModal">
+        <div class="modal__overlay"></div>
+        <div class="modal__content">
+            <button class="modal__close" id="enquireModalClose" aria-label="Close modal">&times;</button>
+            <h2 class="modal__title">To engage with us please fill in your details.</h2>
+            <form class="modal__form" id="enquireForm">
+                <!-- Hidden fields for backend integration -->
+                <input type="hidden" id="enquirePageURL" name="pageURL" value="{{PROJECT_URL}}">
+                <input type="hidden" id="enquireProjectName" name="projectName" value="{{PROJECT_NAME}}">
+                <input type="hidden" id="enquireSource" name="source" value="enquire-now">
+                
+                <div class="form__group">
+                    <input type="text" class="form__input" id="enquireName" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="form__group form__group--mobile">
+                    <div class="form__mobile-wrapper">
+                        <select class="form__country-code" id="enquireCountryCode" name="countryCode" aria-label="Country Code" data-mobile-country-code="true">
+                            <option value="+91" selected>🇮🇳 +91</option>
+                            <option value="+971">🇦🇪 +971</option>
+                            <option value="+1">🇺🇸 +1</option>
+                        </select>
+                        <input type="tel" class="form__input form__input--mobile" id="enquireMobile" name="mobile" placeholder="Mobile Number" required pattern="^[6-9]\d{9}$" maxlength="14" data-mobile-validation="true" oninput="autoFormatMobile(this); validateRealtimeMobile(this);">
+                    </div>
+                    <span class="form__error" id="enquireMobileError" role="alert" aria-live="polite"></span>
+                </div>
+                
+                <!-- OTP Verification Section -->
+                <div class="form__otp-section" id="enquireOtpSection" style="display: none;">
+                    <div class="form__group">
+                        <label class="form__label">Please verify your phone number with OTP</label>
+                        <div class="form__otp-wrapper">
+                            <button type="button" class="btn btn--secondary" id="enquireSendOtpBtn">Send OTP</button>
+                            <input type="text" class="form__input form__input--otp" id="enquireOtp" name="otp" placeholder="Enter OTP" maxlength="6" style="display: none;">
+                            <button type="button" class="btn btn--secondary" id="enquireVerifyOtpBtn" style="display: none;">Verify OTP</button>
+                        </div>
+                        <span class="form__error" id="enquireOtpError" role="alert" aria-live="polite"></span>
+                    </div>
+                </div>
+                
+                <button type="submit" class="btn btn--primary" id="enquireSubmitBtn">Submit</button>
+            </form>
+            <div class="modal__success" id="enquireSuccess" style="display: none;">
+                <p class="modal__success-text">We appreciate your interest in our project. Our team shall contact you very soon.</p>
+            </div>
+            <div class="modal__error" id="enquireError" style="display: none;">
+                <p class="modal__error-text">Sorry! something went wrong. Please try again.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Download Brochure Modal -->
+    <div class="modal" id="brochureModal">
+        <div class="modal__overlay"></div>
+        <div class="modal__content">
+            <button class="modal__close" id="brochureModalClose" aria-label="Close modal">&times;</button>
+            <h2 class="modal__title">Download Brochure</h2>
+            <p class="modal__subtitle">To engage with us please fill in your details.</p>
+            <form class="modal__form" id="brochureForm">
+                <!-- Hidden fields for backend integration -->
+                <input type="hidden" id="brochurePageURL" name="pageURL" value="{{PROJECT_URL}}">
+                <input type="hidden" id="brochureProjectName" name="projectName" value="{{PROJECT_NAME}}">
+                <input type="hidden" id="brochureSource" name="source" value="brochure-download">
+                
+                <div class="form__group">
+                    <input type="text" class="form__input" id="brochureName" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="form__group form__group--mobile">
+                    <div class="form__mobile-wrapper">
+                        <select class="form__country-code" id="brochureCountryCode" name="countryCode" aria-label="Country Code" data-mobile-country-code="true">
+                            <option value="+91" selected>🇮🇳 +91</option>
+                            <option value="+971">🇦🇪 +971</option>
+                            <option value="+1">🇺🇸 +1</option>
+                        </select>
+                        <input type="tel" class="form__input form__input--mobile" id="brochureMobile" name="mobile" placeholder="Mobile Number" required pattern="^[6-9]\d{9}$" maxlength="14" data-mobile-validation="true" oninput="autoFormatMobile(this); validateRealtimeMobile(this);">
+                    </div>
+                    <span class="form__error" id="brochureMobileError" role="alert" aria-live="polite"></span>
+                </div>
+                
+                <!-- OTP Verification Section -->
+                <div class="form__otp-section" id="brochureOtpSection" style="display: none;">
+                    <div class="form__group">
+                        <label class="form__label">Please verify your phone number with OTP</label>
+                        <div class="form__otp-wrapper">
+                            <button type="button" class="btn btn--secondary" id="brochureSendOtpBtn">Send OTP</button>
+                            <input type="text" class="form__input form__input--otp" id="brochureOtp" name="otp" placeholder="Enter OTP" maxlength="6" style="display: none;">
+                            <button type="button" class="btn btn--secondary" id="brochureVerifyOtpBtn" style="display: none;">Verify OTP</button>
+                        </div>
+                        <span class="form__error" id="brochureOtpError" role="alert" aria-live="polite"></span>
+                    </div>
+                </div>
+                
+                <button type="submit" class="btn btn--primary" id="brochureSubmitBtn">Submit</button>
+            </form>
+            <div class="modal__success" id="brochureSuccess" style="display: none;">
+                <p class="modal__success-text">We appreciate your interest in our project. Our team shall contact you very soon.</p>
+            </div>
+            <div class="modal__error" id="brochureError" style="display: none;">
+                <p class="modal__error-text">Sorry! something went wrong. Please try again.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Unlock Price Modal -->
+    <div class="modal" id="unlockPriceModal">
+        <div class="modal__overlay"></div>
+        <div class="modal__content">
+            <button class="modal__close" id="unlockPriceModalClose" aria-label="Close modal">&times;</button>
+            <h2 class="modal__title">Get the best deals and offers</h2>
+            <form class="modal__form" id="unlockPriceForm">
+                <!-- Hidden fields for backend integration -->
+                <input type="hidden" id="unlockPricePageURL" name="pageURL" value="{{PROJECT_URL}}">
+                <input type="hidden" id="unlockPriceProjectName" name="projectName" value="{{PROJECT_NAME}}">
+                <input type="hidden" id="unlockPriceSource" name="source" value="unlock-price">
+                <input type="hidden" id="unlockPriceType" name="villaType" value="">
+                
+                <div class="form__group">
+                    <input type="text" class="form__input" id="unlockPriceName" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="form__group form__group--mobile">
+                    <div class="form__mobile-wrapper">
+                        <select class="form__country-code" id="unlockPriceCountryCode" name="countryCode" aria-label="Country Code" data-mobile-country-code="true">
+                            <option value="+91" selected>🇮🇳 +91</option>
+                            <option value="+971">🇦🇪 +971</option>
+                            <option value="+1">🇺🇸 +1</option>
+                        </select>
+                        <input type="tel" class="form__input form__input--mobile" id="unlockPriceMobile" name="mobile" placeholder="Mobile Number" required pattern="^[6-9]\d{9}$" maxlength="14" data-mobile-validation="true" oninput="autoFormatMobile(this); validateRealtimeMobile(this);">
+                    </div>
+                    <span class="form__error" id="unlockPriceMobileError" role="alert" aria-live="polite"></span>
+                </div>
+                
+                <!-- OTP Verification Section -->
+                <div class="form__otp-section" id="unlockPriceOtpSection" style="display: none;">
+                    <div class="form__group">
+                        <label class="form__label">Please verify your phone number with OTP</label>
+                        <div class="form__otp-wrapper">
+                            <button type="button" class="btn btn--secondary" id="unlockPriceSendOtpBtn">Send OTP</button>
+                            <input type="text" class="form__input form__input--otp" id="unlockPriceOtp" name="otp" placeholder="Enter OTP" maxlength="6" style="display: none;">
+                            <button type="button" class="btn btn--secondary" id="unlockPriceVerifyOtpBtn" style="display: none;">Verify OTP</button>
+                        </div>
+                        <span class="form__error" id="unlockPriceOtpError" role="alert" aria-live="polite"></span>
+                    </div>
+                </div>
+                
+                <button type="submit" class="btn btn--primary" id="unlockPriceSubmitBtn">Submit</button>
+            </form>
+            <div class="modal__success" id="unlockPriceSuccess" style="display: none;">
+                <p class="modal__success-text">We appreciate your interest in our project. Our team shall contact you very soon.</p>
+            </div>
+            <div class="modal__error" id="unlockPriceError" style="display: none;">
+                <p class="modal__error-text">Sorry! something went wrong. Please try again.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox__close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+        <img src="" alt="" class="lightbox__image" id="lightboxImage">
+        <button class="lightbox__prev" id="lightboxPrev" aria-label="Previous image">&lt;</button>
+        <button class="lightbox__next" id="lightboxNext" aria-label="Next image">&gt;</button>
+    </div>
+
+    <!-- Scripts -->
+    <script src="./js/main.js"></script>
+</body>
+</html>

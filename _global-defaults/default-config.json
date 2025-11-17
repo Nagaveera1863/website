@@ -1,0 +1,15 @@
+{
+  "company_name": "Nisarga Vista Groups",
+  "primary_mobile_numbers": [
+    "+919036639090",
+    "+919066004455"
+  ],
+  "social_links": {
+    "facebook": "https://www.facebook.com/nisargavistagroups/",
+    "instagram": "https://www.instagram.com/nisargavistagroups/"
+  },
+  "default_contact_cta_text": "Book a Site Visit",
+  "default_brochure_cta_text": "Download Brochure",
+  "whatsapp_pre_filled_message": "Hello, I am interested in your project. Please share the details."
+}
+

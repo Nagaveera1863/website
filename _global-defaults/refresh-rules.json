@@ -1,0 +1,219 @@
+{
+  "rules": [
+    {
+      "id": "outdated-hero",
+      "name": "Outdated Hero Section",
+      "severity": "high",
+      "description": "Detects hero images larger than 2MB, missing CTA above fold, or absence of srcset attributes",
+      "checks": [
+        {
+          "type": "file-size",
+          "path": "assets/hero/*.{jpg,jpeg,png}",
+          "maxSizeMB": 2,
+          "message": "Hero images should be optimized and under 2MB"
+        },
+        {
+          "type": "html-content",
+          "selector": ".hero",
+          "required": [".hero__cta-group", ".btn--primary"],
+          "message": "Hero section should have CTA buttons above the fold"
+        },
+        {
+          "type": "html-attribute",
+          "selector": ".hero__image",
+          "requiredAttributes": ["srcset", "loading"],
+          "message": "Hero images should have srcset for responsive loading and loading attribute"
+        }
+      ],
+      "patchId": "hero-optimizations"
+    },
+    {
+      "id": "missing-webp",
+      "name": "Missing WebP Fallbacks",
+      "severity": "medium",
+      "description": "Images without WebP format fallbacks for better performance",
+      "checks": [
+        {
+          "type": "file-format",
+          "path": "assets/**/*.{jpg,jpeg,png}",
+          "requireWebP": true,
+          "message": "Images should have WebP versions for better compression"
+        },
+        {
+          "type": "html-content",
+          "selector": "img[src$='.jpg'], img[src$='.png']",
+          "required": ["srcset"],
+          "message": "JPG/PNG images should have srcset with WebP fallback"
+        }
+      ],
+      "patchId": "add-webp-fallback"
+    },
+    {
+      "id": "non-responsive-tabs",
+      "name": "Non-Responsive Tabs",
+      "severity": "medium",
+      "description": "Tabs without ARIA roles or mobile-scroll support",
+      "checks": [
+        {
+          "type": "html-attribute",
+          "selector": ".floor-plans__tab, [role='tab']",
+          "requiredAttributes": ["role", "aria-selected", "aria-controls"],
+          "message": "Tabs should have proper ARIA attributes for accessibility"
+        },
+        {
+          "type": "css-class",
+          "selector": ".floor-plans__tabs",
+          "requiredClasses": ["overflow-x-auto", "scroll-smooth"],
+          "message": "Tab container should support horizontal scrolling on mobile"
+        }
+      ],
+      "patchId": "aria-tabs"
+    },
+    {
+      "id": "heavy-css",
+      "name": "Heavy CSS Files",
+      "severity": "medium",
+      "description": "CSS files larger than 150KB or inline critical CSS larger than 50KB",
+      "checks": [
+        {
+          "type": "file-size",
+          "path": "css/*.css",
+          "maxSizeKB": 150,
+          "message": "CSS files should be optimized and under 150KB"
+        },
+        {
+          "type": "html-content",
+          "selector": "style",
+          "maxInlineSizeKB": 50,
+          "message": "Inline critical CSS should be under 50KB"
+        }
+      ],
+      "patchId": "optimize-css"
+    },
+    {
+      "id": "missing-aria",
+      "name": "Missing ARIA in Modals",
+      "severity": "high",
+      "description": "Modals without focus trap code or proper ARIA attributes",
+      "checks": [
+        {
+          "type": "html-attribute",
+          "selector": ".modal",
+          "requiredAttributes": ["role", "aria-modal", "aria-labelledby"],
+          "message": "Modals should have proper ARIA attributes"
+        },
+        {
+          "type": "js-content",
+          "file": "js/main.js",
+          "requiredCode": ["focus trap", "keyboard navigation", "Escape key"],
+          "message": "Modal JavaScript should include focus trap and keyboard navigation"
+        }
+      ],
+      "patchId": "modal-focus-trap"
+    },
+    {
+      "id": "missing-meta",
+      "name": "Missing SEO Meta Tags",
+      "severity": "high",
+      "description": "Missing essential SEO meta tags like og:title, og:image, or canonical",
+      "checks": [
+        {
+          "type": "html-content",
+          "selector": "head",
+          "required": [
+            "meta[property='og:title']",
+            "meta[property='og:image']",
+            "link[rel='canonical']"
+          ],
+          "message": "Essential SEO meta tags (og:title, og:image, canonical) should be present"
+        }
+      ],
+      "patchId": "add-seo-meta"
+    },
+    {
+      "id": "analytics-missing",
+      "name": "Missing Analytics Events",
+      "severity": "low",
+      "description": "No dataLayer pushes on CTA clicks or form submissions",
+      "checks": [
+        {
+          "type": "js-content",
+          "file": "js/main.js",
+          "requiredCode": ["dataLayer.push", "trackEvent"],
+          "message": "JavaScript should include analytics event tracking for CTAs and forms"
+        },
+        {
+          "type": "html-attribute",
+          "selector": ".btn--primary, form",
+          "requiredAttributes": ["data-track"],
+          "optional": true,
+          "message": "CTAs and forms should have data-track attributes for analytics"
+        }
+      ],
+      "patchId": "add-dataLayer-events"
+    },
+    {
+      "id": "missing-lazy-load",
+      "name": "Missing Lazy Loading",
+      "severity": "medium",
+      "description": "Below-fold images without lazy loading attributes",
+      "checks": [
+        {
+          "type": "html-attribute",
+          "selector": "img:not(.hero__image)",
+          "requiredAttributes": ["loading"],
+          "message": "Below-fold images should have loading='lazy' attribute"
+        }
+      ],
+      "patchId": "add-lazy-loading"
+    },
+    {
+      "id": "missing-srcset",
+      "name": "Missing Responsive Images",
+      "severity": "medium",
+      "description": "Images without srcset attributes for responsive loading",
+      "checks": [
+        {
+          "type": "html-attribute",
+          "selector": "img[src*='gallery'], img[src*='amenities']",
+          "requiredAttributes": ["srcset"],
+          "message": "Gallery and amenities images should have srcset for responsive loading"
+        }
+      ],
+      "patchId": "add-srcset"
+    },
+    {
+      "id": "missing-structured-data",
+      "name": "Missing Structured Data",
+      "severity": "high",
+      "description": "Missing JSON-LD structured data for SEO",
+      "checks": [
+        {
+          "type": "html-content",
+          "selector": "head",
+          "required": ["script[type='application/ld+json']"],
+          "message": "Page should include JSON-LD structured data for better SEO"
+        }
+      ],
+      "patchId": "add-structured-data"
+    }
+  ],
+  "severityLevels": {
+    "high": {
+      "priority": 1,
+      "actionRequired": true,
+      "estimatedTimeHrs": 2
+    },
+    "medium": {
+      "priority": 2,
+      "actionRequired": true,
+      "estimatedTimeHrs": 1
+    },
+    "low": {
+      "priority": 3,
+      "actionRequired": false,
+      "estimatedTimeHrs": 0.5
+    }
+  }
+}
+

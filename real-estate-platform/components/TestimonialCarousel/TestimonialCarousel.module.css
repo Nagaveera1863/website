@@ -1,0 +1,145 @@
+/* TestimonialCarousel Component Styles */
+
+.carousel {
+  @apply relative w-full;
+}
+
+.empty {
+  @apply p-8 text-center text-gray-500 bg-gray-50 rounded-lg;
+}
+
+.slideContainer {
+  @apply relative;
+}
+
+.arrow {
+  @apply absolute top-1/2 -translate-y-1/2 z-10;
+  @apply w-10 h-10 rounded-full bg-white shadow-lg;
+  @apply flex items-center justify-center;
+  @apply text-gray-700 hover:text-blue-600;
+  @apply hover:bg-gray-50 transition-all duration-200;
+  @apply border border-gray-200;
+  border: none;
+  cursor: pointer;
+}
+
+.arrow:hover {
+  @apply scale-110;
+}
+
+.arrowPrev {
+  @apply left-4;
+}
+
+.arrowNext {
+  @apply right-4;
+}
+
+.card {
+  @apply bg-white rounded-lg shadow-md p-8;
+  @apply border border-gray-200;
+  @apply text-center;
+}
+
+.quoteIcon {
+  @apply text-6xl text-blue-100 font-serif leading-none mb-4;
+}
+
+.text {
+  @apply text-lg text-gray-700 mb-6;
+  @apply italic;
+  line-height: 1.8;
+}
+
+.rating {
+  @apply flex items-center justify-center gap-1 mb-6;
+}
+
+.starFilled {
+  @apply text-yellow-400;
+}
+
+.starEmpty {
+  @apply text-gray-300;
+}
+
+.author {
+  @apply flex items-center justify-center gap-4;
+}
+
+.authorImage {
+  @apply relative w-16 h-16 rounded-full overflow-hidden;
+  @apply border-2 border-blue-100;
+  flex-shrink: 0;
+}
+
+.image {
+  @apply object-cover;
+}
+
+.authorInfo {
+  @apply text-left;
+}
+
+.authorName {
+  @apply font-semibold text-gray-900;
+}
+
+.authorRole {
+  @apply text-sm text-gray-600;
+}
+
+.projectName {
+  @apply text-xs text-blue-600 mt-1;
+}
+
+.indicators {
+  @apply flex items-center justify-center gap-2 mt-6;
+}
+
+.indicator {
+  @apply w-2 h-2 rounded-full bg-gray-300;
+  @apply hover:bg-gray-400 transition-colors duration-200;
+  border: none;
+  cursor: pointer;
+}
+
+.indicatorActive {
+  @apply bg-blue-600 w-8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .card {
+    @apply p-6;
+  }
+
+  .quoteIcon {
+    @apply text-4xl;
+  }
+
+  .text {
+    @apply text-base;
+  }
+
+  .arrow {
+    @apply w-8 h-8;
+  }
+
+  .arrowPrev {
+    @apply left-2;
+  }
+
+  .arrowNext {
+    @apply right-2;
+  }
+
+  .author {
+    @apply flex-col;
+  }
+
+  .authorInfo {
+    @apply text-center;
+  }
+}
+

@@ -1,0 +1,21 @@
+{
+  "id": "add-seo-meta",
+  "title": "Add Missing SEO Meta Tags",
+  "summary": "Adds essential SEO meta tags including og:title, og:image, and canonical URL to improve search engine visibility.",
+  "estimatedTimeHrs": 0.5,
+  "severity": "high",
+  "changes": [
+    {
+      "file": "index.html",
+      "action": "modify",
+      "changes": [
+        {
+          "type": "insert",
+          "after": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+          "insert": "    <meta property=\"og:type\" content=\"website\">\n    <meta property=\"og:url\" content=\"{{PROJECT_URL}}\">\n    <meta property=\"og:title\" content=\"{{PROJECT_NAME}} - Luxury Real Estate | {{COMPANY_NAME}}\">\n    <meta property=\"og:description\" content=\"{{PROJECT_DESCRIPTION}}\">\n    <meta property=\"og:image\" content=\"./assets/logos/og-image.jpg\">\n    <link rel=\"canonical\" href=\"{{PROJECT_URL}}\">"
+        }
+      ]
+    }
+  ]
+}
+

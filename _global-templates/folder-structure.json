@@ -1,0 +1,41 @@
+{
+  "folders": [
+    "assets",
+    "assets/hero",
+    "assets/about",
+    "assets/amenities",
+    "assets/gallery",
+    "assets/floor-plans",
+    "assets/master-plan",
+    "assets/pricing",
+    "assets/brochure",
+    "assets/icons",
+    "assets/logos",
+    "assets/videos",
+    "css",
+    "js",
+    "data"
+  ],
+  "files": [
+    "index.html",
+    "css/style.css",
+    "js/main.js",
+    "README.md",
+    "design-decisions.md"
+  ],
+  "placeholder_files": [
+    "assets/hero/hero-1.jpg.placeholder",
+    "assets/hero/hero-2.jpg.placeholder",
+    "assets/gallery/gallery-01.jpg.placeholder",
+    "assets/gallery/gallery-02.jpg.placeholder",
+    "assets/gallery/gallery-03.jpg.placeholder",
+    "assets/floor-plans/fp-type1.png.placeholder",
+    "assets/floor-plans/fp-type2.png.placeholder",
+    "assets/floor-plans/fp-type3.png.placeholder",
+    "assets/master-plan/master-plan.png.placeholder",
+    "assets/brochure/brochure.pdf.placeholder",
+    "assets/icons/icon-1.svg.placeholder",
+    "assets/logos/logo.png.placeholder"
+  ]
+}
+
